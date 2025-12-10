@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Back to School AGAIN!!! 🤣</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    hello world! This is back to school 2
+    <div>this is a div (divider element)</div>
+    <div>this is another div</div>
+    <span>this is span one</span>
+    <span>this is span two</span>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet dolores
+      ipsam maiores fugit totam autem minima non illum perspiciatis natus,
+      voluptatum cupiditate assumenda repudiandae, soluta aspernatur, quis modi
+      nisi voluptates.
+    </p>
+  </body>
+  <body>
+    <h1>Welcome Back to School</h1>
+    <script
+      type="module"
+      src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"
+    ></script>
+
+    <fieldset>
+      <legend>Filter the view</legend>
+      <input type="button" value="Oregon and Washington only" id="onw" />
+      <input type="button" value="Clear filter" id="clear" />
+      <input type="button" value="Undo" id="undo" />
+    </fieldset>
+
+    <tableau-viz
+      id="tableauViz"
+      src="https://public.tableau.com/views/Superstore_embedded_800x800/Overview"
+      toolbar="bottom"
+      hide-tabs
+      height="1000px"
+      width="1000px"
+    >
+    </tableau-viz>
+    <script src="app.js"></script>
+  </body>
+</html>

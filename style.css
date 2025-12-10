@@ -1,0 +1,244 @@
+/* =========================
+   GLOBAL MEGA CHAOS
+========================= */
+body {
+  margin: 0;
+  font-family: "Comic Sans MS", "Papyrus", cursive;
+  background: radial-gradient(circle, darkblue, black);
+  color: lime;
+  overflow-x: hidden;
+  animation: nightPulse 8s infinite alternate;
+}
+
+@keyframes nightPulse {
+  from {
+    background-position: 0% 0%;
+  }
+  to {
+    background-position: 100% 100%;
+  }
+}
+
+/* =========================
+   FALLING SNOW
+========================= */
+body::after {
+  content: "❄ ❅ ❆ ❄ ❅ ❆ ❄ ❅ ❆";
+  position: fixed;
+  top: -10%;
+  left: 0;
+  width: 100%;
+  font-size: 3rem;
+  opacity: 0.8;
+  animation: snowFall 10s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes snowFall {
+  from {
+    transform: translateY(-10%);
+  }
+  to {
+    transform: translateY(120%);
+  }
+}
+
+/* =========================
+   BOSS TITLE
+========================= */
+body::before {
+  content: "🎅🦈🌪️";
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 3rem;
+  color: gold;
+  text-shadow: 4px 4px red, -4px -4px green;
+  z-index: 9999;
+  animation: bossReveal 1.3s infinite alternate;
+}
+
+@keyframes bossReveal {
+  from {
+    transform: translateX(-50%) scale(1);
+  }
+  to {
+    transform: translateX(-50%) scale(1.15);
+  }
+}
+
+/* =========================
+   SANTA LASER MODE
+========================= */
+h1 {
+  text-align: center;
+  font-size: 4rem;
+  position: relative;
+  animation: santaRage 0.3s infinite alternate;
+}
+
+h1::before,
+h1::after {
+  content: "🔥";
+  position: absolute;
+  top: 60%;
+  font-size: 2rem;
+  animation: laserBlast 0.2s infinite;
+}
+
+h1::before {
+  left: 30%;
+}
+h1::after {
+  right: 30%;
+}
+
+@keyframes santaRage {
+  from {
+    transform: rotate(-2deg);
+  }
+  to {
+    transform: rotate(2deg);
+  }
+}
+
+@keyframes laserBlast {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+}
+
+/* =========================
+   SHARK TORNADO
+========================= */
+div {
+  background: conic-gradient(from 0deg, aqua, navy, black, aqua);
+  border: 6px dotted red;
+  padding: 20px;
+  margin: 10px;
+  animation: tornadoSpin 1s infinite linear;
+}
+
+@keyframes tornadoSpin {
+  from {
+    transform: rotate(0deg) scale(1);
+  }
+  to {
+    transform: rotate(360deg) scale(1.1);
+  }
+}
+
+/* =========================
+   FLYING SHARKS
+========================= */
+span::after {
+  content: " 🦈";
+  animation: sharkAttack 2s infinite linear;
+}
+
+@keyframes sharkAttack {
+  from {
+    transform: translateX(-100px);
+  }
+  to {
+    transform: translateX(100px) rotate(360deg);
+  }
+}
+
+/* =========================
+   PARAGRAPHS = ICE DAMAGE
+========================= */
+p {
+  background: linear-gradient(lightblue, white);
+  border-radius: 30px;
+  padding: 20px;
+  animation: freeze 1.2s infinite alternate;
+}
+
+@keyframes freeze {
+  from {
+    filter: blur(0);
+  }
+  to {
+    filter: blur(2px);
+  }
+}
+
+/* =========================
+   BUTTONS TRIGGER APOCALYPSE
+========================= */
+input[type="button"] {
+  background: linear-gradient(red, darkred);
+  color: white;
+  border: 5px solid gold;
+  border-radius: 50px;
+  padding: 15px 25px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  animation: buttonPulse 0.7s infinite alternate;
+}
+
+input[type="button"]:hover {
+  content: "💥";
+  transform: scale(1.4) rotate(10deg);
+  background: linear-gradient(green, lime);
+}
+
+@keyframes buttonPulse {
+  from {
+    box-shadow: 0 0 10px red;
+  }
+  to {
+    box-shadow: 0 0 40px gold;
+  }
+}
+
+/* =========================
+   SUMMONING CIRCLE
+========================= */
+tableau-viz {
+  border: 12px double gold;
+  border-radius: 40px;
+  box-shadow: 0 0 30px red, 0 0 60px green, 0 0 90px aqua;
+  animation: summonBeast 2s infinite alternate;
+}
+
+@keyframes summonBeast {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08) rotate(-1deg);
+  }
+}
+
+/* =========================
+   SCREEN SHAKE (FINAL FORM)
+========================= */
+fieldset {
+  animation: screenShake 0.3s infinite;
+}
+
+@keyframes screenShake {
+  0% {
+    transform: translate(0);
+  }
+  25% {
+    transform: translate(-3px, 3px);
+  }
+  50% {
+    transform: translate(3px, -3px);
+  }
+  75% {
+    transform: translate(-3px, -3px);
+  }
+  100% {
+    transform: translate(0);
+  }
+}
